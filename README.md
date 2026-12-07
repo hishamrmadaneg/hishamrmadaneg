@@ -4,6 +4,7 @@
 
 ## What I do
 
+- 🏢 Executive Director of Marketing & Media at **Technovation** — Dr. Mohamed El-Guindy's technology consulting firm ([thetechnovation.com](https://www.thetechnovation.com))
 - 🎬 Digital Content Manager for **Dr. Mohamed El-Guindy** — the **Code Breaker** cybersecurity channel ([drelguindy.com](https://drelguindy.com))
 - 💻 Web design & development — WordPress, Shopify, Salla, and any CMS; e-commerce stores end to end
 - 📺 YouTube channels: [ليش كذا؟](https://www.youtube.com/@leshkedha) · [القصة الكاملة](https://www.youtube.com/@AlQissaAlKamilaTV) · في رحاب الله (Quran)
