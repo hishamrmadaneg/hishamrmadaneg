@@ -32,7 +32,7 @@
 - Builds complete specialized work teams of Egyptians and Arabs — the highest results at the fairest cost.
 
 
-**Code examples:** real working patterns in PHP, JavaScript, TypeScript, CSS, HTML, SQL and Python — see [`examples/`](examples/).
+**Code examples:** real working patterns in PHP, JavaScript, TypeScript, CSS, HTML, SQL and Python — see [`stack/`](stack/).
 
 Contact: hisham0rmadan@gmail.com · Handle everywhere: **hishamrmadan**
 

@@ -1,0 +1,8 @@
+profile/cards/*.svg linguist-generated=true
+stack/*.php linguist-detectable=true linguist-language=PHP
+stack/*.ts linguist-detectable=true linguist-language=TypeScript
+stack/*.js linguist-detectable=true linguist-language=JavaScript
+stack/*.css linguist-detectable=true linguist-language=CSS
+stack/*.html linguist-detectable=true linguist-language=HTML
+stack/*.sql linguist-detectable=true linguist-language=SQL
+stack/*.py linguist-detectable=true linguist-language=Python
