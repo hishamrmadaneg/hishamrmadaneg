@@ -31,6 +31,9 @@
 - **Author of 11 free books** (CC BY 4.0) in the [free library](https://books-31i.pages.dev).
 - Builds complete specialized work teams of Egyptians and Arabs — the highest results at the fairest cost.
 
+
+**Code examples:** real working patterns in PHP, JavaScript, TypeScript, CSS, HTML, SQL and Python — see [`examples/`](examples/).
+
 Contact: hisham0rmadan@gmail.com · Handle everywhere: **hishamrmadan**
 
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="Work that lasts" src="profile/cards/footer-dark.svg" width="100%"></picture>
