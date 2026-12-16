@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img">
+<style>
+text{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.sq{transform-origin:center;transform-box:fill-box;animation:pop .5s both}
+.fd{animation:fade 1s both}
+.rs{animation:rise .7s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+</style>
+<rect width="1280" height="360" rx="18" fill="#0d1117"/>
+<rect x="1" y="1" width="1278" height="358" rx="17" fill="none" stroke="#30363d"/>
+<text x="48" y="58" font-size="24" fill="#2dd4bf">$ git log --oneline hisham-ramadan</text><circle class="sq" style="animation-delay:0.00s" cx="62" cy="101" r="7" fill="#f5c518"/><text class="rs" style="animation-delay:0.00s" x="92" y="108" font-size="21" fill="#2dd4bf">2026</text><text class="rs" style="animation-delay:0.10s" x="250" y="108" font-size="21" fill="#e6edf3">Executive Director of Marketing &amp; Media at Technovation</text><circle class="sq" style="animation-delay:0.15s" cx="62" cy="139" r="7" fill="#f5c518"/><text class="rs" style="animation-delay:0.15s" x="92" y="146" font-size="21" fill="#2dd4bf">2007</text><text class="rs" style="animation-delay:0.25s" x="250" y="146" font-size="21" fill="#e6edf3">Digital Content Manager for Dr. Mohamed El-Guindy — Code Breaker</text><circle class="sq" style="animation-delay:0.30s" cx="62" cy="177" r="7" fill="#f5c518"/><text class="rs" style="animation-delay:0.30s" x="92" y="184" font-size="21" fill="#2dd4bf">19+ yrs</text><text class="rs" style="animation-delay:0.40s" x="250" y="184" font-size="21" fill="#e6edf3">Advertising, content strategy, planning — 5,000+ campaigns</text><circle class="sq" style="animation-delay:0.45s" cx="62" cy="215" r="7" fill="#f5c518"/><text class="rs" style="animation-delay:0.45s" x="92" y="222" font-size="21" fill="#2dd4bf">author</text><text class="rs" style="animation-delay:0.55s" x="250" y="222" font-size="21" fill="#e6edf3">11 free books (CC BY 4.0) — depth first, evergreen, no thin pages</text><circle class="sq" style="animation-delay:0.60s" cx="62" cy="253" r="7" fill="#f5c518"/><text class="rs" style="animation-delay:0.60s" x="92" y="260" font-size="21" fill="#2dd4bf">builder</text><text class="rs" style="animation-delay:0.70s" x="250" y="260" font-size="21" fill="#e6edf3">WordPress / Shopify / Salla stores, themes, templates, platforms</text><circle class="sq" style="animation-delay:0.75s" cx="62" cy="291" r="7" fill="#f5c518"/><text class="rs" style="animation-delay:0.75s" x="92" y="298" font-size="21" fill="#2dd4bf">teams</text><text class="rs" style="animation-delay:0.85s" x="250" y="298" font-size="21" fill="#e6edf3">Complete Egyptian &amp; Arab work teams — highest results, fairest cost</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="190" viewBox="0 0 630 190" role="img">
+<style>
+text{font-family:ui-monospace,Menlo,Consolas,monospace;white-space:pre}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}60%{opacity:1;transform:scale(1.15)}100%{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.sq{transform-origin:center;transform-box:fill-box;animation:pop .5s both}
+.fd{animation:fade 1s both}
+.rs{animation:rise .7s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+</style>
+<rect width="630" height="190" rx="18" fill="#ffffff"/>
+<rect x="1" y="1" width="628" height="188" rx="17" fill="none" stroke="#d0d7de"/>
+
+<rect x="24" y="24" width="20" height="20" rx="5" fill="#b45309"/>
+<text class="rs" x="60" y="58" font-size="27" font-weight="bold" fill="#1f2328">arabic-viral-script-skill</text>
+<text class="fd" style="animation-delay:.3s" x="60" y="104" font-size="19" fill="#59636e">Agent skill for Arabic viral short scripts</text>
+<text class="fd" style="animation-delay:.5s" x="60" y="152" font-size="18" fill="#0f766e">Skill · MIT</text>
+</svg>
