@@ -18,9 +18,18 @@
 <a href="https://hisham.heshamrabea.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-wordpress-light.svg"><img alt="WordPress site" src="profile/cards/link-wordpress-dark.svg" width="23%"></picture></a>
 <a href="https://drelguindy.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-elguindy-light.svg"><img alt="Dr. Mohamed El-Guindy" src="profile/cards/link-elguindy-dark.svg" width="23%"></picture></a>
 
-**Hisham Ramadan — هشام رمضان.** Digital content and marketing since 2007. Executive Director of Marketing & Media at Technovation; Digital Content Manager for Dr. Mohamed El-Guindy (Code Breaker). 5,000+ campaigns, 11 free books, WordPress and e-commerce builder. Depth first, evergreen work — I put every name in its true place.
+**Hisham Ramadan — هشام رمضان.** Digital content, marketing and web development since 2007 — 19+ years of depth-first, evergreen work. I put every name in its true place.
 
-YouTube: [ليش كذا؟](https://www.youtube.com/@leshkedha) · [القصة الكاملة](https://www.youtube.com/@AlQissaAlKamilaTV) · [أي حاجة](https://www.youtube.com/@ayhagaeg) · [ليه بنعمل كده؟](https://www.youtube.com/@LehBen3melKedaEG)
+- **Technovation** — Marketing Manager & Executive Director of Marketing & Media (since Dec 2026).
+- **Dr. Mohamed El-Guindy (Code Breaker)** — Digital Content Manager since 2007; built and run [drelguindy.com](https://drelguindy.com).
+- **Al-Qahira wal Nas TV (القاهرة والناس)** — advertiser & social media manager; verified and grew its Facebook page to **3.8 million** followers.
+- **Gernas TV (قناة قرناس)** — channel manager: website design, advertising and content management.
+- **Egypt Ministry of Youth & Sports** — since 2013, head of the follow-up department since 2020.
+- **Infomedia** — web developer 2010-2020.
+- **5,000+ advertising campaigns** across Meta and Google; content analysis, content creation and planning.
+- **Professional in all web programming languages** — HTML, CSS, JavaScript, TypeScript, PHP, Python, MySQL, Node.js, React, Vue, Laravel, and every CMS: WordPress, WooCommerce, Shopify, Salla. Websites, e-commerce stores, themes and platforms built end to end.
+- **Author of 11 free books** (CC BY 4.0) in the [free library](https://books-31i.pages.dev).
+- Builds complete specialized work teams of Egyptians and Arabs — the highest results at the fairest cost.
 
 Contact: hisham0rmadan@gmail.com · Handle everywhere: **hishamrmadan**
 

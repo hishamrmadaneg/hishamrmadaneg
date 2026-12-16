@@ -67,17 +67,22 @@ def header(t):
 <text class="fd" style="animation-delay:.6s" x="472" y="222" font-size="20" fill="{t['muted']}">Digital content &amp; marketing since 2007</text>
 <text class="fd" style="animation-delay:.8s" x="472" y="254" font-size="20" fill="{t['muted']}">Executive Director of Marketing &amp; Media — Technovation</text>
 <text class="fd" style="animation-delay:1s" x="472" y="286" font-size="20" fill="{t['muted']}">Digital Content Manager — Dr. Mohamed El-Guindy</text>
-<text class="fd" style="animation-delay:1.2s" x="472" y="340" font-size="19" fill="{t['accent2']}">19+ years · 5,000+ campaigns · 11 free books</text>'''
+<text class="fd" style="animation-delay:1.1s" x="472" y="318" font-size="20" fill="{t['muted']}">Al-Qahira wal Nas TV — 3.8M followers page</text>
+<text class="fd" style="animation-delay:1.2s" x="472" y="368" font-size="19" fill="{t['accent2']}">19+ years · 5,000+ campaigns · 11 free books</text>'''
     return shell(1280, 420, t, body)
 
 def about(t):
     rows = [
         ("2026", "Executive Director of Marketing & Media at Technovation"),
         ("2007", "Digital Content Manager for Dr. Mohamed El-Guindy — Code Breaker"),
-        ("19+ yrs", "Advertising, content strategy, planning — 5,000+ campaigns"),
-        ("author", "11 free books (CC BY 4.0) — depth first, evergreen, no thin pages"),
-        ("builder", "WordPress / Shopify / Salla stores, themes, templates, platforms"),
-        ("teams", "Complete Egyptian & Arab work teams — highest results, fairest cost"),
+        ("TV", "Al-Qahira wal Nas (القاهرة والناس) — 3.8M followers page"),
+        ("TV", "Gernas TV (قناة قرناس) — manager: site, ads, content"),
+        ("2013", "Egypt Ministry of Youth & Sports — head of follow-up dept"),
+        ("2010", "Web developer at Infomedia (2010-2020)"),
+        ("19+ yrs", "Advertising, content analysis & strategy — 5,000+ campaigns"),
+        ("author", "11 free books (CC BY 4.0) — depth first, evergreen"),
+        ("code", "Professional in ALL web programming languages"),
+        ("teams", "Complete Egyptian & Arab teams — highest results, fairest cost"),
     ]
     body = f'<text x="48" y="58" font-size="24" fill="{t["accent"]}">$ git log --oneline hisham-ramadan</text>'
     for i, (k, v) in enumerate(rows):
@@ -85,11 +90,12 @@ def about(t):
         body += f'<circle class="sq" style="animation-delay:{i*0.15:.2f}s" cx="62" cy="{y-7}" r="7" fill="{t["accent2"]}"/>'
         body += f'<text class="rs" style="animation-delay:{i*0.15:.2f}s" x="92" y="{y}" font-size="21" fill="{t["accent"]}">{esc(k)}</text>'
         body += f'<text class="rs" style="animation-delay:{i*0.15+0.1:.2f}s" x="250" y="{y}" font-size="21" fill="{t["text"]}">{esc(v)}</text>'
-    return shell(1280, 360, t, body)
+    return shell(1280, 512, t, body)
 
 def stack(t):
-    items = ["WordPress", "WooCommerce", "Shopify", "Salla", "PHP", "JavaScript",
-             "HTML/CSS", "SEO", "Meta Ads", "Google Ads", "YouTube", "Content Strategy"]
+    items = ["HTML5", "CSS3", "JavaScript", "TypeScript", "PHP", "Python",
+             "MySQL", "Node.js", "React", "Vue.js", "Laravel", "WordPress",
+             "WooCommerce", "Shopify", "Salla", "SEO / Ads"]
     body = f'<text x="48" y="58" font-size="26" font-weight="bold" fill="{t["text"]}">Stack &amp; craft</text>'
     for i, name in enumerate(items):
         c, r = i % 4, i // 4
@@ -97,10 +103,10 @@ def stack(t):
         body += f'<g class="rs" style="animation-delay:{i*0.08:.2f}s"><rect x="{x}" y="{y}" width="282" height="58" rx="12" fill="{t["panel"]}" stroke="{t["border"]}"/>'
         body += f'<rect x="{x+18}" y="{y+19}" width="20" height="20" rx="5" fill="{t["accent"]}"/>'
         body += f'<text x="{x+54}" y="{y+37}" font-size="21" fill="{t["text"]}">{esc(name)}</text></g>'
-    return shell(1280, 340, t, body)
+    return shell(1280, 416, t, body)
 
 def stats(t):
-    data = [("19+", "years"), ("5,000+", "campaigns"), ("11", "free books"), ("7", "public repos")]
+    data = [("19+", "years"), ("5,000+", "campaigns"), ("11", "free books"), ("3.8M", "TV page followers")]
     body = f'<text x="48" y="58" font-size="26" font-weight="bold" fill="{t["text"]}">Numbers that took decades</text>'
     for i, (n, label) in enumerate(data):
         x = 48 + i * 302
@@ -172,9 +178,18 @@ def main():
 <a href="https://hisham.heshamrabea.com">{picture("link-wordpress", "WordPress site", "23%")}</a>
 <a href="https://drelguindy.com">{picture("link-elguindy", "Dr. Mohamed El-Guindy", "23%")}</a>
 
-**Hisham Ramadan — هشام رمضان.** Digital content and marketing since 2007. Executive Director of Marketing & Media at Technovation; Digital Content Manager for Dr. Mohamed El-Guindy (Code Breaker). 5,000+ campaigns, 11 free books, WordPress and e-commerce builder. Depth first, evergreen work — I put every name in its true place.
+**Hisham Ramadan — هشام رمضان.** Digital content, marketing and web development since 2007 — 19+ years of depth-first, evergreen work. I put every name in its true place.
 
-YouTube: [ليش كذا؟](https://www.youtube.com/@leshkedha) · [القصة الكاملة](https://www.youtube.com/@AlQissaAlKamilaTV) · [أي حاجة](https://www.youtube.com/@ayhagaeg) · [ليه بنعمل كده؟](https://www.youtube.com/@LehBen3melKedaEG)
+- **Technovation** — Marketing Manager & Executive Director of Marketing & Media (since Dec 2026).
+- **Dr. Mohamed El-Guindy (Code Breaker)** — Digital Content Manager since 2007; built and run [drelguindy.com](https://drelguindy.com).
+- **Al-Qahira wal Nas TV (القاهرة والناس)** — advertiser & social media manager; verified and grew its Facebook page to **3.8 million** followers.
+- **Gernas TV (قناة قرناس)** — channel manager: website design, advertising and content management.
+- **Egypt Ministry of Youth & Sports** — since 2013, head of the follow-up department since 2020.
+- **Infomedia** — web developer 2010-2020.
+- **5,000+ advertising campaigns** across Meta and Google; content analysis, content creation and planning.
+- **Professional in all web programming languages** — HTML, CSS, JavaScript, TypeScript, PHP, Python, MySQL, Node.js, React, Vue, Laravel, and every CMS: WordPress, WooCommerce, Shopify, Salla. Websites, e-commerce stores, themes and platforms built end to end.
+- **Author of 11 free books** (CC BY 4.0) in the [free library](https://books-31i.pages.dev).
+- Builds complete specialized work teams of Egyptians and Arabs — the highest results at the fairest cost.
 
 Contact: hisham0rmadan@gmail.com · Handle everywhere: **hishamrmadan**
 
