@@ -1,20 +1,19 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="Hisham Ramadan — I put every name in its true place" src="profile/cards/header-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="Hisham Ramadan — digital content, marketing and web development since 2007" src="profile/cards/header-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="Career log since 2007" src="profile/cards/about-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About Hisham Ramadan: Technovation, Dr. Mohamed El-Guindy, Al-Qahira wal Nas TV, Gernas TV, Egypt Ministry of Youth & Sports, Infomedia" src="profile/cards/about-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack and craft" src="profile/cards/stack-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img alt="Stack: WordPress, WooCommerce, Shopify, Salla, PHP, JavaScript, TypeScript, CSS, HTML, SQL, Python, Meta Ads, Google Ads, SEO" src="profile/cards/stack-dark.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="19+ years, 5,000+ campaigns, 11 free books" src="profile/cards/stats-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="19+ years, 5,000+ advertising campaigns, 3.8 million Facebook followers, 11 free books" src="profile/cards/stats-dark.svg" width="100%"></picture>
 
 ## Selected work
 
-<a href="https://github.com/hishamrmadaneg/how-to"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img alt="how-to" src="profile/cards/project-1-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/hishamrmadaneg/misho-mart-pro"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg"><img alt="misho-mart-pro" src="profile/cards/project-2-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/hishamrmadaneg/arabic-viral-script-skill"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img alt="arabic-viral-script-skill" src="profile/cards/project-3-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/hishamrmadaneg/free-arabic-website-templates"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img alt="free-arabic-website-templates" src="profile/cards/project-4-dark.svg" width="49%"></picture></a>
-
-<a href="https://hisham-6wn.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-brand-light.svg"><img alt="Brand site" src="profile/cards/link-brand-dark.svg" width="23%"></picture></a>
-<a href="https://books-31i.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-books-light.svg"><img alt="Free books library" src="profile/cards/link-books-dark.svg" width="23%"></picture></a>
+<a href="https://github.com/hishamrmadaneg/how-to"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-how-to-light.svg"><img alt="how-to — copy-paste guides for websites, WordPress, marketing and AI" src="profile/cards/link-how-to-dark.svg" width="23%"></picture></a>
+<a href="https://github.com/hishamrmadaneg/misho-mart-pro"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-misho-light.svg"><img alt="Misho Mart Pro — free Arabic RTL WooCommerce theme" src="profile/cards/link-misho-dark.svg" width="23%"></picture></a>
+<a href="https://github.com/hishamrmadaneg/arabic-viral-script-skill"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-skill-light.svg"><img alt="Arabic viral script skill for AI assistants" src="profile/cards/link-skill-dark.svg" width="23%"></picture></a>
+<a href="https://github.com/hishamrmadaneg/free-arabic-website-templates"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-templates-light.svg"><img alt="Free Arabic RTL website templates" src="profile/cards/link-templates-dark.svg" width="23%"></picture></a>
+<a href="https://hisham-6wn.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-portfolio-light.svg"><img alt="Portfolio and CV — hisham-6wn.pages.dev" src="profile/cards/link-portfolio-dark.svg" width="23%"></picture></a>
+<a href="https://books-31i.pages.dev"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-library-light.svg"><img alt="Free library — 11 books" src="profile/cards/link-library-dark.svg" width="23%"></picture></a>
 <a href="https://hisham.heshamrabea.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-wordpress-light.svg"><img alt="WordPress site" src="profile/cards/link-wordpress-dark.svg" width="23%"></picture></a>
 <a href="https://drelguindy.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-elguindy-light.svg"><img alt="Dr. Mohamed El-Guindy" src="profile/cards/link-elguindy-dark.svg" width="23%"></picture></a>
 
@@ -34,6 +33,8 @@
 
 **Code examples:** real working patterns in PHP, JavaScript, TypeScript, CSS, HTML, SQL and Python — see [`stack/`](stack/).
 
+**Open-source Arabic AI skills:** [arabic-viral-script-skill](https://github.com/hishamrmadaneg/arabic-viral-script-skill) · [arabic-paid-ads-skill](https://github.com/hishamrmadaneg/arabic-paid-ads-skill) · [arabic-youtube-script-skill](https://github.com/hishamrmadaneg/arabic-youtube-script-skill)
+
 Contact: hisham0rmadan@gmail.com · Handle everywhere: **hishamrmadan**
 
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="Work that lasts" src="profile/cards/footer-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img alt="Built by Hisham Ramadan — handle everywhere: hishamrmadan" src="profile/cards/footer-dark.svg" width="100%"></picture>
